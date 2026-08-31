@@ -1,0 +1,101 @@
+body {
+    background-color: white;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0px;
+}
+
+.header-button {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 20px;
+    cursor: pointer;
+    border-radius: 40px;
+}
+.header-button:hover {
+    color: gold;
+    background-color: black;
+    border: none;
+    padding: 40px;
+    border-radius: 60px;
+}
+
+header {
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+}
+nav {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+}
+nav a:hover {
+    text-decoration: underline;
+    color: gold;
+}
+header img {
+    height: 120px;
+}
+
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    background-color: white;
+    color: black;
+}
+
+.hero img {
+    max-width: 100%;
+    height: auto;
+}
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 1rem;
+    width: 80%;
+}
+
+.hero h2 {
+    font-size: 16px;
+    margin-bottom: 1rem;
+    width: 80%;
+}
+.hero p {
+    font-size: 16px;
+    width: 80%;
+    color: gold;
+}
+footer {
+    background-color: black;
+    color: white;
+    display: grid;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+}
+
+.footer-links ul {
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.footer-links a {
+    color: white;
+    text-decoration: none;
+}
+.footer-links a:hover {
+    text-decoration: underline;
+    color: gold;
+}
